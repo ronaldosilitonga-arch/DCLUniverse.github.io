@@ -5577,7 +5577,31 @@ preloadCityBrands().then(()=>{
   $('map-area').classList.remove('city-loading');
  }
 });
-</script><!-- Three.js MIT License, copyright three.js authors; city character uses the existing V1 Renderpeople Sophia asset; captured upper-body walk reference from the Three.js r160 Mixamo Soldier example. --><!-- The MIT License
+</script>
+<audio id="bgMusic" loop preload="none">
+  <source src="assets/ambient.mp3" type="audio/mpeg">
+</audio>
+
+<button id="soundToggle">Sound off</button>
+
+<script>
+const music = document.getElementById('bgMusic');
+const toggle = document.getElementById('soundToggle');
+
+music.volume = 0.25;
+
+toggle.addEventListener('click', async () => {
+  if (music.paused) {
+    await music.play();
+    toggle.textContent = 'Sound on';
+  } else {
+    music.pause();
+    toggle.textContent = 'Sound off';
+  }
+});
+</script>
+
+<!-- Three.js MIT License, copyright three.js authors; city character uses the existing V1 Renderpeople Sophia asset; captured upper-body walk reference from the Three.js r160 Mixamo Soldier example. --><!-- The MIT License
 
 Copyright © 2010-2023 three.js authors
 
