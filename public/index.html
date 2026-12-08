@@ -5578,6 +5578,22 @@ preloadCityBrands().then(()=>{
  }
 });
 </script>
+
+<style>
+#soundToggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  background: rgba(20, 35, 43, 0.85);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+}
+</style>
 <audio id="bgMusic" loop preload="none">
   <source src="assets/ambient.mp3" type="audio/mpeg">
 </audio>
